@@ -24,3 +24,6 @@ resource "azurerm_resource_group" "rg_example" {
   name     = "my-resource-group"
   location = "eastus"
 }
+
+
+# Second line to test Github
